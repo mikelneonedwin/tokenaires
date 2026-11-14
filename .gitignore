@@ -1,6 +1,5 @@
 node_modules/
 dist/
-.env
 coverage/
 *.tsbuildinfo
 .DS_Store
@@ -10,3 +9,4 @@ CLAUDE.md
 CODEX.md
 .openai/
 setup.sh
+config.bat
