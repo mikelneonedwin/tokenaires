@@ -16,7 +16,7 @@
     "node": ">=22.15"
   },
   "scripts": {
-    "build": "node init && tsup",
+    "build": "tsup",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run --maxWorkers=2"
