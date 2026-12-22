@@ -21,4 +21,4 @@ export default tseslint.config(
     files: ['eslint.config.js'],
     extends: [tseslint.configs.disableTypeChecked],
   },
-);																																																																																																																																																																																																																																																																										
+);
